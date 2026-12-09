@@ -26,6 +26,7 @@
 - [Best HVAC Contractor Fl Clearwater | Mark Brothers HVAC](https://local-business-guides.github.io/mark-brothers-hvac-clearwater/best-hvac-contractor-fl-clearwater/): Choosing the best HVAC contractor in Clearwater, FL? Get heating and cooling guidance for your property. Call Mark Brothers HVAC to discuss your needs.
 
 ## Newsroom
+- [Clearwater Owners Can Start Planning With New Mark Brothers HVAC Installation Guide](https://local-business-guides.github.io/mark-brothers-hvac-clearwater/news/2026-12-09-clearwater-owners-can-start-planning-with-new-mark/): Mark Brothers HVAC has released a Clearwater air conditioning installation guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-09)
 - [Mark Brothers HVAC Shares Guide to Air Conditioning Contractor Clearwater](https://local-business-guides.github.io/mark-brothers-hvac-clearwater/news/2026-11-24-mark-brothers-hvac-shares-guide-to-air/): Mark Brothers HVAC published a Clearwater-focused guide this week, with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-24)
 - [Mark Brothers HVAC Shares Heating Contractor Clearwater Guide](https://local-business-guides.github.io/mark-brothers-hvac-clearwater/news/2026-11-23-mark-brothers-hvac-shares-heating-contractor/): Mark Brothers HVAC released a Clearwater heating contractor guide, a YouTube video, a podcast episode and a SoundCloud audio version this week. (2026-11-23)
 - [Mark Brothers HVAC Shares Clearwater Heating and Cooling Guide](https://local-business-guides.github.io/mark-brothers-hvac-clearwater/news/2026-11-16-mark-brothers-hvac-shares-clearwater-heating-and/): Mark Brothers HVAC has released a guide about HVAC services in Clearwater, with related video, podcast and audio versions. (2026-11-16)
@@ -41,4 +42,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/mark-brothers-hvac-clearwater/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/mark-brothers-hvac-clearwater/news/rss.xml)
-- [Main resource site](https://mark-brothers-hvac-clearwater.localbusinesses1.chatgpt.site/news/2026-12-08-mark-brothers-hvac-adds-a-local-repair-guide-for-clearwater/)
+- [Main resource site](https://mark-brothers-hvac-clearwater.localbusinesses1.chatgpt.site/air-conditioning-installation-clearwater/)
