@@ -47,4 +47,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/mark-brothers-hvac-clearwater/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/mark-brothers-hvac-clearwater/news/rss.xml)
-- [Main resource site](https://mark-brothers-hvac-clearwater.localbusinesses1.chatgpt.site/news/2026-12-10-clearwater-owners-get-new-mark-brothers-hvac-guide-for-home/)
+- [Main resource site](https://mark-brothers-hvac-clearwater.localbusinesses1.chatgpt.site/news/2026-12-17-clearwater-readers-can-explore-hvac-services-in-mark/)
